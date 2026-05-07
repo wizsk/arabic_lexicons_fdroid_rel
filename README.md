@@ -1,0 +1,1 @@
+# arabic_lexicons_fdroid_rel
